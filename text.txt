@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>So Jayo Hritik 😴</title>
+<style>
+    body{
+        background: linear-gradient(135deg, #1e3c72, #2a5298);
+        color: white;
+        text-align: center;
+        font-family: Arial, sans-serif;
+        padding-top: 50px;
+    }
+    h1{
+        font-size: 50px;
+        animation: blink 1s infinite;
+    }
+    p{
+        font-size: 25px;
+    }
+    img{
+        width: 250px;
+        border-radius: 20px;
+        margin: 15px;
+    }
+    @keyframes blink{
+        50%{opacity:0.5;}
+    }
+</style>
+</head>
+<body>
+
+<h1>😴 So Jayo Hritik! 😴</h1>
+<p>Phone band karo, sapno mein jao! 🌙✨</p>
+
+<img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=500" alt="Sleeping">
+<img src="https://images.unsplash.com/photo-1508672019048-805c876b67e2?w=500" alt="Cute Sleep">
+
+<p>😂 Good Night, Hritik! Sweet Dreams! 😂</p>
+
+</body>
+</html>
